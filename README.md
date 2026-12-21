@@ -1,18 +1,18 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Yo ! WordPress, Open Web, Open Source &amp; geekeries diverses." width="100%"></picture>
 
-Je bricole des sites depuis les années 2000, de SPIP à Drupal et, surtout, WordPress.
+GitHub, c’est mon terrain de jeu pour bidouiller sur mon temps libre : quelques projets perso et mes contributions à des projets open source et WordPress.
 
 **💼 Côté pro**
-- Fondateur d’[Antisilo](https://antisilo.pm), pour tirer le meilleur de votre usine à sites WordPress
+**- [NEW] Lancement d’[Antisilo](https://antisilo.pm) fin 2026, pour mieux accompagner les entreprises gérant une usine à sites WordPress ou Drupal**
 - [Jasonnade](https://jasonnade.fr), mon atelier de création de sites
 
 **🤝 Ce que je fais d’autre**
-- Je préside l’[Association WordPress Francophone](https://wpfr.net) depuis 2023
-- Je bidouille des plugins, comme [Live Weather Station](https://github.com/Weather-Station-Software/live-weather-station) ou [TrackerWasher](https://github.com/jaz-on/trackerwasher)
+- Je préside l’[Association WordPress Francophone](https://wpfr.net) depuis 2023 et participe à l'animation de la communauté WordPress francophone
+- Je bidouille des projets comme [Live Weather Station](https://github.com/Weather-Station-Software/live-weather-station), SPTE, French Typo ou [TrackerWasher](https://github.com/jaz-on/trackerwasher)
 
 **🎲 Le reste du temps**
-- Jeux vidéo, jeux de rôle, géographie, science-fiction et tout ce qui touche à la création d’univers fictifs
-- Un peu trop fan de bières artisanales et de cafés en grain, d’après les mauvaises langues…
+- Jeux vidéo, jeux de rôle, science-fiction et tout ce qui touche à la création d’univers fictifs
+- Fan de bières artisanales et de cafés en grain
 
 **📝 Sur [mon blog](https://jasonrouet.com/journal/)**
 <!-- BLOG-POST-LIST:START -->
